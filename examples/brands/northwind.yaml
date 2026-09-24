@@ -1,0 +1,30 @@
+# Example brand profile for the fictional "Northwind Financial".
+# Domains use the .example TLD (RFC 2606) — they are not real and are never fetched
+# by the test suite, which points everything at a local server instead.
+schema_version: 1
+name: Northwind Financial
+slug: northwind
+
+environments:
+  production: www.northwindfinancial.example
+  staging: staging.northwindfinancial.example
+
+disclaimers:
+  - "This article is for general informational purposes and is not financial advice."
+
+brand_name:
+  correct: Northwind
+  common_typos:
+    - Northwynd
+    - North Wind
+    - Norhtwind
+
+card_selectors:
+  - card
+  - tile
+  - promo
+  - module
+  - teaser
+
+allowed_external_domains:
+  - partner-rewards.example
